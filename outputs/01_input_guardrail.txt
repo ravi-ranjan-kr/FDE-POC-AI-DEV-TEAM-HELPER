@@ -1,0 +1,11 @@
+BLOCKED : False
+REASON  : None — input was safe
+
+SANITIZED INPUT:
+Build a REST API in Python using FastAPI that manages a simple Todo List application.
+- CRUD operations: Create, Read, Update, Delete todo items
+- Each todo: id, title, description, completed (bool), created_at timestamp
+- SQLite database for persistence using SQLAlchemy ORM
+- Input validation using Pydantic models
+- Proper HTTP status codes (200, 201, 404, 422)
+- Health check endpoint at GET /health

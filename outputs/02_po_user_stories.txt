@@ -1,0 +1,5 @@
+1. As a user, I want create a todo so that I can capture tasks I need to do.
+2. As a user, I want retrieve a list of todos so that I can view all my tasks.
+3. As a user, I want retrieve a single todo by id so that I can inspect details of one task.
+4. As a user, I want update a todo so that I can mark tasks as completed or correct information.
+5. As a user, I want delete a todo so that I can remove tasks I no longer need.
